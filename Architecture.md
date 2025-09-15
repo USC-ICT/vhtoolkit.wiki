@@ -1,0 +1,9 @@
+The VHToolkit is powered by the Rapid Integration & Development Environment ([RIDE](https://ride.ict.usc.edu)). RIDE is a research and development (R&D) middleware platform that combines government, industry, and academic technologies to provide a rapid prototyping sandbox for real-time applications. RIDE is developed at USC ICT, in collaboration with its partners.
+
+RIDE follows a three-layered architecture, see the figure below. The foundation is the _Engine Layer_, with a current focus on the Unity game engine. This provides core capabilities, including rendering, user interface (UI), and audio. The _Middleware Layer_ adds common prototyping functionalities (e.g., networking and cloud interfaces) and VH-specific technologies, including speech recognition, nonverbal behavior generation, and text-to-speech generation. Both Engine and Middleware Layer functionality are incorporated in the RIDE API. Individual projects are developed in the _Project Layer_, leveraging the RIDE API. This layer can act as an incubation area where proven technology can be incorporated back into the Middleware Layer, benefiting all users. RIDE functionality can be freely mixed and matched with native Unity and custom code.
+
+<img width="969" height="491" alt="image" src="https://github.com/user-attachments/assets/9ca81673-bc94-4513-95d0-06271b83ee16" />
+
+The VHToolkit leverages RIDE’s architecture, API, and a subset of the functionality, in particular the cloud services interface and VH-related technologies (e.g., speech, NLP). For most capabilities, a technical implementation exists for both a cloud and a local option, see Figure below. For instance, for NLP, developers can choose between ChatGPT and Anthropic Claude cloud services or a local RASA end point.
+
+<img width="975" height="413" alt="image" src="https://github.com/user-attachments/assets/e3513677-550f-49c5-ba8d-8faa4839fd54" />
