@@ -1,0 +1,55 @@
+# Unity Projects
+The VHToolkit consists of a Unity application that includes characters, nonverbal behavior generation, and nonverbal behavior realization, together with integrations to audio-visual sensing, speech recognition, natural language processing, and text-to-speech services. It comes with two sample Unity projects, for each of its main rendering pipelines:
+* URP (Universal Rendering Pipeline): lower fidelity graphics that run on all platforms, including mobile and the web
+* HDRP (High Definition Rendering Pipeline): higher fidelity graphics that mainly run on desktops
+
+Choose whichever project best fits your hardware platform. Both projects are feature par, only differing in the Unity rendering pipeline used. For details on downloading and installing Unity, see below.
+
+# AI Cloud Services and API Keys
+The VHToolkit uses AI Cloud services, for which you'll need to create and enter your own API keys in the configuration file. Most of these service offer a free tier. For the sample project, the main required services are:
+* [Azure Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-to-text), for speech recognition. In the Azure console, [create a Speech resource](https://learn.microsoft.com/en-us/azure/developer/intro/azure-developer-create-resources) and create an API key from the API Access menu. 
+* [ChatGPT](https://openai.com/api), for natural language processing. In the Organization Settings of the API Platform, select the [API Keys](https://platform.openai.com/settings/organization/api-keys) menu to create your key. 
+* [AWS Polly](https://aws.amazon.com/polly), for text-to-speech synthesis. In the AWS Console, create an AWS Polly resource, and [create an access key and a secret key](https://docs.aws.amazon.com/polly/latest/dg/getting-started.html). 
+
+To add your own API keys to the VHToolkit, in Unity:
+* Use the Debug menu at the top left and go to the Config sub menu
+* Click Open Folder Location and open the ride.json file
+* Add your keys to the appropriate sections:
+  * AzureSpeech
+  * OpenAIChatGPT
+  * AWSPolly
+* Save the file
+* Restart the Unity project 
+
+# Unity Packages
+
+The VHToolkit is powered by the [RIDE](https://ride.ict.usc.edu) platform, which is distributed through Unity's UPM package manager. These packages can be used independently for Unity-based AI development, with native integrations with AWS, Azure, OpenAI, and Stability AI, among others. 
+
+The VHToolkit Unity sample projects use the following packages:
+* RIDE.Cognition: contains interfaces, implementations, and samples for audio-visual sensing, speech recognition, natural language processing and text-to-speech
+* RIDE.VH: contains the interface, implementation, and sample for nonverbal behavior generation
+
+Both packages automatically pull in dependent packages, including RIDE.Abstract and RIDE.Core, which contain the main RIDE API and implementations for core functionality, including logging, configuration, web service interfaces, etc.
+
+To use any of these packages, search for edu.usc.ict.ride in Unity's package manager.
+
+# Hardware and Software Requirements
+* Unity version: 6000.1.5f1
+* Unity Editor system requirements
+  * https://docs.unity3d.com/2023.2/Documentation/Manual/system-requirements.html 
+* Development environment: 
+  * Main development OS: Windows
+  * IDE: MS Visual Studio 2022
+  * Supporting tools: Git; required for certain Unity packages
+  * Lip sync generation for pre-recorded audio: [FaceFX](https://facefx.com) (requires separately license)
+
+# Unity Download and Installation
+* Download and install the [Unity Hub](https://unity.com/unity-hub)
+* Run the Unity Hub and log in with a Unity account
+* Note there's not need to download a Unity version yet
+
+# Loading the Unity Project
+* In the main project folder, run runUnity.bat 
+  * Note that this automatically downloads the proper version of Unity if it has not yet been installed
+* Open and Play the main scene, Assets/Scenes/SampleScene
+  * Note, if generating a local standalone build, initial compile may take 1.5+ hours due to HDRP shader compilation. The subsequent iterative compile times will be much quicker.
