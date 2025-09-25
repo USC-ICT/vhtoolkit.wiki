@@ -109,5 +109,5 @@ This character prefab has the following main components:
 # Limitations
 Generated nonverbal behavior schedule is fairly basic and typically requires a human pass with the Timeline editor tools. 
 
-## Known Issues
+# Known Issues
 N/A
