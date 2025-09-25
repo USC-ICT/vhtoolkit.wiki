@@ -89,7 +89,7 @@ The rules to generate this behavior can be found and edited in \nvbg\nvbg\data\n
 
 The NVBG can either be run as a separate stand-alone module, which is used for offline generation of behaviors on Windows, or embedded within Unity, which is used for real-time generation when interfacing with a cloud NLP AI service on iOS. The stand-alone version is in \nvbg\nvbg. The embedded version is in\Daybreak\Assets\Ride_Dependencies\NonVerbalBehaviorGenerator.
 
-For more details on the NVBG, see [here](https://vhtoolkit.ict.usc.edu/vhtk-documentation.html) or search the main [VHToolkit website](https://vhtoolkit.ict.usc.edu/).
+For more details on the NVBG, see [here](https://vhtoolkit.ict.usc.edu/VHTK-doc/NonVerbal-Behavior-Generator_14581900.html) or search the main [VHToolkit website](https://vhtoolkit.ict.usc.edu/).
 
 ## Nonverbal Behavior Realization 
 The BML schedule described above is interpreted and realized in real-time in Unity. The VH character is set up as a Unity humanoid character, see \Daybreak\Assets\VH\Vita\Characters\ChrKevin\Prefabs\ChrKevinPrefab
