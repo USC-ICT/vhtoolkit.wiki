@@ -36,7 +36,7 @@ To use any of these packages, search for edu.usc.ict.ride in Unity's package man
 # Hardware and Software Requirements
 * Unity version: 6000.1.5f1
 * Unity Editor system requirements
-  * https://docs.unity3d.com/2023.2/Documentation/Manual/system-requirements.html 
+  * [Unity 6000.1](https://docs.unity3d.com/6000.1/Documentation/Manual/system-requirements.html)
 * Development environment: 
   * Main development OS: Windows
   * IDE: MS Visual Studio 2022
@@ -49,7 +49,8 @@ To use any of these packages, search for edu.usc.ict.ride in Unity's package man
 * Note there's not need to download a Unity version yet
 
 # Loading the Unity Project
+* Choose a project folder per the preferred rendering pipeline, either VHUnityHDRP or VHUnityURP
 * In the main project folder, run runUnity.bat 
   * Note that this automatically downloads the proper version of Unity if it has not yet been installed
 * Open and Play the main scene, Assets/Scenes/SampleScene
-  * Note, if generating a local standalone build, initial compile may take 1.5+ hours due to HDRP shader compilation. The subsequent iterative compile times will be much quicker.
+  * Note, if generating a local standalone build, initial compile may take 1.5+ hours due to HDRP/URP shader compilation. The subsequent iterative compile times will be much quicker.
