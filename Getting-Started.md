@@ -56,10 +56,10 @@ To use any of these packages, search for edu.usc.ict.ride in Unity's package man
 
 # Navigating the SampleScene
 * Guidance for use of the scene is displayed in the initial Overview menu of the persistent IMGUI panel in the upper left of the screen. 
-<img width="1285" height="723" alt="HDRP_VH_01" src="https://github.com/user-attachments/assets/47a5b514-26c2-4fb8-a199-3eab0c8a7161" />
+<img width="637" height="359" alt="HDRP_VH_01" src="https://github.com/user-attachments/assets/47a5b514-26c2-4fb8-a199-3eab0c8a7161" />
 
 * Advance to the Main panel and click *Character* and select from characters made in-house by the ICT, or a sub-set of characters from the Microsoft Rocketbox Avatar library,
-<img width="1275" height="717" alt="HDRP_VH_02" src="https://github.com/user-attachments/assets/800feb95-937d-4501-9635-dbdf2821afce" />
+<img width="637" height="359" alt="HDRP_VH_02" src="https://github.com/user-attachments/assets/800feb95-937d-4501-9635-dbdf2821afce" />
 
 * Use the various capabilities buttons to switch and compare different cloud services.
 
