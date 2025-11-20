@@ -39,13 +39,13 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 7. Drag prefab into scene at approximate location of Civilian Kevin; disable Civilian Kevin object in scene.
 8. Play scene and test the virtual human's capabilities and dialogue.
 
-# Character Creator 5 Additional Steps
+# Character Creator 5 VH Additional Steps
 
 New CC5 characters may have additional brow, eye lash and facial hair child layers inside the FBX which include blend shapes but do not animate by default with the corresponding Animator Controller. Instead, an "Override" Animator Controller with specific assets must be setup for the character. 
 
 <img width="555" height="875" alt="Unity_Ride_Visemes" src="https://github.com/user-attachments/assets/f146c24c-f8fb-4085-a81a-22886414bd22" />
 
-1. Top menu, select RIDE > Visemes
+1. Top menu, select Ride > Visemes
 2. In the Visemes window, drag the desired CC5 asset prefab to the Character Root field (e.g. ccJohn)
 3. Ensure Output Folder path is correct to save generated assets
 3. Drag the associated base Animator Controller to the window (e.g. CCMaleAnimatorController)
