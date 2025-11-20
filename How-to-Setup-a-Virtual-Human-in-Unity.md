@@ -55,6 +55,8 @@ New CC5 characters may have additional brow, eye lash and facial hair child laye
 
 # Reference Images
 
+Refer to the components and their values in the reference images below for successful setup of an example CC virtual human prefab.
+
 <img width="626" height="1262" alt="CC_VH_Components1" src="https://github.com/user-attachments/assets/867af9a9-605a-4c37-a6f3-b701b210e4b6" />
 
 <img width="627" height="1321" alt="CC_VH_Components2" src="https://github.com/user-attachments/assets/c76926fa-e089-43d4-82ff-348f167fc26e" />
