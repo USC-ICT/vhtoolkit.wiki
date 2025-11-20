@@ -15,30 +15,29 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 
 1. Open the SampleScene of the respective project. 
 2. Select the prefab of the imported CC character.
-3. Add the following components:
-   * VH Character Profile
-   * Mecanim Character
+3. Animator, set Controller to CCMaleAvatarController or CCFemaleAvatarController (refer to steps in the next section for "Override" controller) and set Avatar to CC_Default_AvatarAvatar
+4. Add the following components:
+   * VH Character Profile (add voice(s), NonverbalBehaviorGeneratorSystemCCFemale or Male, and custom prompt)
+   * Mecanim Character (set Starting Posture and Voice Name)
    * Gaze Controller_IK
-   * Facial Animation Player_Animator (not currently working)
-   * Head Controller
-   * Blink Controller
-   * Saccade Controller
+   * Facial Animation Player_Animator (not currently working; however, set Animator to the current CC prefab)
+   * Head Controller (set Neck Transform Name to current CC prefab transform, e.g. CC_Base_Head; Nod Amplifer as 10)
+   * Blink Controller (set Eye Lid Controller Params values according to current CC, e.g., 045_blink_lf and 045_blink_rf) 
+   * Saccade Controller (set Eye Transform Names according to current CC, e.g., CC_Base_L_Eye and CC_Base_R_Eye; Mode -> Listen, Magnitude Scalar as 0.6; expand and ensure Eye Transform Name, Is Inverted -> Off) 
    * Generic Male Adult Gesture Map
-   * BML Event Handler
-   * Character Controller -> MecanimManager (in scene)
-   * Cutscene Prefab -> Cutscene01 (in scene)
-   * Trim BML Timing When Parsing -> Off
+   * BML Event Handler (set Character Controller to MechanimManager (in scene) and Cutscene Prefab to Cutscene01; Trim BML Timing When Parsing -> Off)
 
    Optional:
    * Animator Messenger
-   * Listening Controller
-   * Mirroring Controller
+   * Listening Controller (set Head Controller to current CC)
+   * Mirroring Controller (set Character to current CC)
+5. Add SoundNode as child object to CC prefab.
 
-   Note: Refer to values used for the component fields in the reference images of an example CC virtual human.
+   Note: Refer to values used for the component fields in the reference images that follow of an example CC virtual human.
 
-4. Ensure changes saved.
-5. Drag prefab into scene at approximate location of Civilian Kevin; disable Civilian Kevin object in scene.
-6. Play scene and test the virtual human's capabilities and dialogue.
+6. Ensure changes saved.
+7. Drag prefab into scene at approximate location of Civilian Kevin; disable Civilian Kevin object in scene.
+8. Play scene and test the virtual human's capabilities and dialogue.
 
 # Character Creator 5 Additional Steps
 
