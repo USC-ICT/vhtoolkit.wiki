@@ -56,7 +56,9 @@ New CC5 characters may have additional brow, eye lash and facial hair child laye
 
 # Reference Images
 
-<img width="760" height="1418" alt="ccJohn02" src="https://github.com/user-attachments/assets/8181ccf7-60f7-4117-bc4d-88791890db03" />
+<img width="626" height="1262" alt="CC_VH_Components1" src="https://github.com/user-attachments/assets/867af9a9-605a-4c37-a6f3-b701b210e4b6" />
 
-<img width="747" height="1258" alt="ccJohn03" src="https://github.com/user-attachments/assets/d187659c-df4b-44b1-9282-43bffc4e39eb" />
+<img width="627" height="1321" alt="CC_VH_Components2" src="https://github.com/user-attachments/assets/c76926fa-e089-43d4-82ff-348f167fc26e" />
+
+<img width="627" height="1175" alt="CC_VH_Components3" src="https://github.com/user-attachments/assets/ad2e1cfd-064e-49b9-8a38-75fbb651aec5" />
 
