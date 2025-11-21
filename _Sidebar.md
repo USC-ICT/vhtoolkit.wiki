@@ -10,6 +10,7 @@
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
 # Tools
 * [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu)
+* [Timeline Editor](https://github.com/USC-ICT/vhtoolkit/wiki/Timeline-Editor)
 # Tutorials
 * [Create a New Character in Character Creator](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Create-and-Integrate-a-Customized-Character-from-Character-Creator)
 * [Setup a New Virtual Human in Unity](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity)
