@@ -6,13 +6,14 @@ The VHToolkit consists of a Unity application that includes characters, nonverba
 Choose whichever project best fits your hardware platform. Both projects are feature par, only differing in the Unity rendering pipeline used. For details on downloading and installing Unity, see below.
 
 # AI Cloud Services and API Keys
-The VHToolkit uses AI Cloud services, for which you'll need to create and enter your own API keys in the configuration file. Most of these service offer a free tier. For the sample project, the main required services are:
+The VHToolkit uses AI Cloud services. The provided [executable release](https://github.com/USC-ICT/vhtoolkit/releases) can be run directly out of the box. For the Unity projects, you'll need to create and enter your own API keys in the configuration file. Most of these service offer a free tier. For the sample project, the main required services are:
 * [Azure Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-to-text), for speech recognition. In the Azure console, [create a Speech resource](https://learn.microsoft.com/en-us/azure/developer/intro/azure-developer-create-resources) and create an API key from the API Access menu. 
 * [ChatGPT](https://openai.com/api), for natural language processing. In the Organization Settings of the API Platform, select the [API Keys](https://platform.openai.com/settings/organization/api-keys) menu to create your key. 
 * [AWS Polly](https://aws.amazon.com/polly), for text-to-speech synthesis. In the AWS Console, create an AWS Polly resource, and [create an access key and a secret key](https://docs.aws.amazon.com/polly/latest/dg/getting-started.html). 
 
 To add your own API keys to the VHToolkit, in Unity:
 * Use the Debug menu at the top left and go to the Config sub menu
+  * <img width="348" height="140" alt="image" src="https://github.com/user-attachments/assets/2dedcbd8-797f-4494-b69c-7907a3785099" />
 * Click Open Folder Location and open the ride.json file
 * Add your keys to the appropriate sections:
   * AzureSpeech
@@ -23,15 +24,13 @@ To add your own API keys to the VHToolkit, in Unity:
 
 # Unity Packages
 
-The VHToolkit is powered by the [RIDE](https://ride.ict.usc.edu) platform, which is distributed through Unity's UPM package manager. These packages can be used independently for Unity-based AI development, with native integrations with AWS, Azure, OpenAI, and Stability AI, among others. 
+The VHToolkit is powered by the [RIDE](https://ride.ict.usc.edu) platform, which is distributed through packages. These packages can be used independently for Unity-based AI development, with native integrations with AWS, Azure, OpenAI, and Stability AI, among others. 
 
 The VHToolkit Unity sample projects use the following packages:
 * RIDE.Cognition: contains interfaces, implementations, and samples for audio-visual sensing, speech recognition, natural language processing and text-to-speech
 * RIDE.VH: contains the interface, implementation, and sample for nonverbal behavior generation
 
 Both packages automatically pull in dependent packages, including RIDE.Abstract and RIDE.Core, which contain the main RIDE API and implementations for core functionality, including logging, configuration, web service interfaces, etc.
-
-To use any of these packages, search for edu.usc.ict.ride in Unity's package manager.
 
 # Hardware and Software Requirements
 * Unity version: 6000.1.5f1
@@ -55,12 +54,10 @@ To use any of these packages, search for edu.usc.ict.ride in Unity's package man
 * Open and Play the main scene, Assets/Scenes/SampleScene
 
 # Navigating the SampleScene
-* Guidance for use of the scene is displayed in the initial Overview menu of the persistent IMGUI panel in the upper left of the screen. 
-<img width="637" height="359" alt="HDRP_VH_01" src="https://github.com/user-attachments/assets/47a5b514-26c2-4fb8-a199-3eab0c8a7161" />
-
-* Advance to the Main panel and click *Character* and select from characters made in-house by the ICT, or a sub-set of characters from the Microsoft Rocketbox Avatar library,
-<img width="637" height="359" alt="HDRP_VH_02" src="https://github.com/user-attachments/assets/800feb95-937d-4501-9635-dbdf2821afce" />
-
+* Guidance for use of the scene is displayed in the initial Overview menu of the [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu) in the upper left of the screen. 
+  * <img width="637" height="359" alt="HDRP_VH_01" src="https://github.com/user-attachments/assets/47a5b514-26c2-4fb8-a199-3eab0c8a7161" />
+* Advance to the Main panel and click *Character* and select from characters made in-house by the ICT, or a sub-set of characters from the Microsoft Rocketbox Avatar library.
+  * <img width="637" height="359" alt="HDRP_VH_02" src="https://github.com/user-attachments/assets/800feb95-937d-4501-9635-dbdf2821afce" />
 * Use the various capabilities buttons to switch and compare different cloud services.
 
 # Build Profiles
