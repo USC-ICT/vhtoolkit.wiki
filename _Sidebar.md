@@ -8,6 +8,8 @@
 * [Natural Language Processing (NLP](https://github.com/USC-ICT/vhtoolkit/wiki/Natural-Language-Processing-(NLP))
 * [Nonverbal Behavior Generation](https://github.com/USC-ICT/vhtoolkit/wiki/NonVerbal-Behavior-Generator-(NVBG))
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
+# Tools
+* [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu)
 # Tutorials
 * [Create a New Character in Character Creator](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Create-and-Integrate-a-Customized-Character-from-Character-Creator)
 * [Setup a New Virtual Human in Unity](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity)
