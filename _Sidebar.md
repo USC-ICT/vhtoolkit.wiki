@@ -13,6 +13,7 @@
 * [Timeline Editor](https://github.com/USC-ICT/vhtoolkit/wiki/Timeline-Editor)
 # Data
 * [Data Types](https://github.com/USC-ICT/vhtoolkit/wiki/Data-Types)
+* [Asset Bundles](https://github.com/USC-ICT/vhtoolkit/wiki/Asset-Bundles)
 # Tutorials
 * [Create a New Character in Character Creator](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Create-and-Integrate-a-Customized-Character-from-Character-Creator)
 * [Setup a New Virtual Human in Unity](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity)
