@@ -1,6 +1,7 @@
 # Getting Started
 * [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started)
 * [Architecture](https://github.com/USC-ICT/vhtoolkit/wiki/Architecture)
+* [Supported Technologies](https://github.com/USC-ICT/vhtoolkit/wiki/Supported-Technologies)
 # Capabilities
 * [Audio-Visual Sensing](https://github.com/USC-ICT/vhtoolkit/wiki/Audio%E2%80%90Visual-Sensing)
 * [Automated Speech Recognition (ASR)](https://github.com/USC-ICT/vhtoolkit/wiki/Automated-Speech-Recognition-(ASR))
