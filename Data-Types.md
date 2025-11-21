@@ -1,4 +1,4 @@
-Core character data is set up in two dedicated Unity projects: VHUnityHDRP-Addressables and VHUnityURP-Addressables. From these, asset bundles (Addressables) are created for use in end-user facing projects, like the two provided examples: VHUnityHDRP and VHUnityURP. 
+Core character data is set up in two dedicated Unity projects: VHUnityHDRP-Addressables and VHUnityURP-Addressables. From these, asset bundles are created for use in end-user facing projects, like the two provided examples: VHUnityHDRP and VHUnityURP. 
 
 | Data Type | Project | Location | File Type | Description |
 | :---- | :---- | :---- | :---- | :---- |
