@@ -16,7 +16,7 @@ wsl ~
 
 This opens the prompt in your Linux home folder. 
 
-Conda is used to create separate environments for each locally running service in order to isolate dependencies. We use the following naming convention: <type>_<tech-name>_env, where type is nlp, asr, tts, etc. 
+Conda is used to create separate environments for each locally running service in order to isolate dependencies. We use the following naming convention: \<type\>\_\<tech-name\>\_env, where type is nlp, asr, tts, etc. For example: asr_whisper_env, nlp_rasa_env, sen_deepface_env.
 
 ## Example
 
