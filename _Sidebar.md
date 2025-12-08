@@ -5,7 +5,7 @@
 # Capabilities
 * [Audio-Visual Sensing](https://github.com/USC-ICT/vhtoolkit/wiki/Audio%E2%80%90Visual-Sensing)
 * [Automated Speech Recognition (ASR)](https://github.com/USC-ICT/vhtoolkit/wiki/Automated-Speech-Recognition-(ASR))
-* [Natural Language Processing (NLP](https://github.com/USC-ICT/vhtoolkit/wiki/Natural-Language-Processing-(NLP))
+* [Natural Language Processing (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Natural-Language-Processing-(NLP))
 * [Nonverbal Behavior Generation](https://github.com/USC-ICT/vhtoolkit/wiki/NonVerbal-Behavior-Generator-(NVBG))
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
 # Tools
