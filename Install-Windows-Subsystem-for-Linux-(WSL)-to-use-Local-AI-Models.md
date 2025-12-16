@@ -1,5 +1,5 @@
 # Overview
-For local services, the VHToolkit typically uses a local endpoint wrapped around a locally running AI model, which are often developed on Linux. These can run on Windows with the Windows Subsystem for Linux (WSL). 
+For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). 
 
 # Installation and Setup
 To install WSL, follow instructions on [https://learn.microsoft.com/en-us/windows/wsl/install](https://learn.microsoft.com/en-us/windows/wsl/install). 
