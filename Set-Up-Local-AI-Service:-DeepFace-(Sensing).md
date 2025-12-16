@@ -38,7 +38,7 @@ When in the correct environment (conda activate sen_deepface_env), type:
 run DeepFace: python %CONDA_PREFIX%/Lib/site-packages/deepface/api/src/api.py  
 ```
 
-## Test DeepFace in VHToolkit Unity sample project
+# Test DeepFace in VHToolkit Unity sample project
 
 * Make sure the local DeepFace endpoint server is running following the instructions above  
 * In Unity, go to the Sensing debug menu  
