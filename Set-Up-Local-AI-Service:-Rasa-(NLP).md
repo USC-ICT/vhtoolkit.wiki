@@ -1,4 +1,4 @@
-# Overview
+# Purpose
 For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). 
 
 This tutorial shows how to set up a local NLP solution that uses [Rasa](https://rasa.com/). We run Rasa as a local endpoint Python server that the VHToolkit connects to. Note that this setup currently uses OpenAI ChatGPT as a cloud service fallback LLM. 
