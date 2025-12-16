@@ -1,4 +1,4 @@
-# Overview
+# Purpose
 For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). 
 
 This tutorial shows how to set up a local sensing solution called [DeepFace](https://github.com/serengil/deepface), a light, open source suite of facial recognition related packages. We run DeepFace as a local endpoint Python server that the VHToolkit connects to. 
