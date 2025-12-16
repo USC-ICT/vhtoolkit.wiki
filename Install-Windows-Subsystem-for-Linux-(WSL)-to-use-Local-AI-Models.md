@@ -28,4 +28,4 @@ conda activate <env-name>
 
 See the following examples for detailed instructions on how to set up a local AI service:
 * [DeepFace (Sensing)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-DeepFace-(Sensing))
-* [Rasa (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP))* 
+* [Rasa (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP))
