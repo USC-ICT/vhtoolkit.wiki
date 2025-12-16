@@ -71,7 +71,7 @@ To add your own API keys to the VHToolkit, in Unity:
 * Restart the Unity project 
 
 ## Local Services
-For local services, the VHToolkit typically uses a local endpoint wrapped around a locally running AI model, which are often developed on Linux. These can run on Windows with the Windows Subsystem for Linux (WSL). See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models) for instructions on how to set up a local AI service on Linux or WSL. 
+For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP)) for instructions on how to set up [Rasa](https://rasa.com) as a local NLP service. 
 
 # Limitations
 WebGL requires a proxy (e.g., AWS Lambda) to mitigate [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) issues.
