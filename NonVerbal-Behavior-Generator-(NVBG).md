@@ -87,16 +87,16 @@ The rules to generate this behavior can be found and edited in \nvbg\nvbg\data\n
 </rule>
 ```
 
-The NVBG can either be run as a separate stand-alone module, which is used for offline generation of behaviors on Windows, or embedded within Unity, which is used for real-time generation when interfacing with a cloud NLP AI service on iOS. The stand-alone version is in \nvbg\nvbg. The embedded version is in\Daybreak\Assets\Ride_Dependencies\NonVerbalBehaviorGenerator.
+The NVBG can either be run as a separate stand-alone module, which is used for offline generation of behaviors on Windows, or embedded within Unity, which is used for real-time generation when interfacing with a cloud NLP AI service on iOS. 
 
 For more details on the NVBG, see [here](https://vhtoolkit.ict.usc.edu/VHTK-doc/NonVerbal-Behavior-Generator_14581900.html) or search the main [VHToolkit website](https://vhtoolkit.ict.usc.edu/).
 
 ## Nonverbal Behavior Realization 
-The BML schedule described above is interpreted and realized in real-time in Unity. The VH character is set up as a Unity humanoid character, see \Daybreak\Assets\VH\Vita\Characters\ChrKevin\Prefabs\ChrKevinPrefab
+The BML schedule described above is interpreted and realized in real-time in Unity. The VH character is set up as a Unity humanoid character.
 
 This character prefab has the following main components:
 * Animator: animation state machine, where individual gestures are grouped by posture (e.g., IdleStandingUpright01). These postures match the ones defined in the NVBG rules. As such, the system needs to know which posture a VH is in, to then select and play from the appropriate suite of gestures. The animator is layered, with facial expressions and mouth shapes defined in the higher layers.
-* MecanimCharacter: main script that executes VH-related functions, including playing speech and gestures. This script resides in \Daybreak\Assets\Ride_Dependencies\vhAssets\mecanim and references supporting scripts in \Daybreak\Assets\Ride_Dependencies\vhAssets\vhutils, including parsing BML.
+* MecanimCharacter: main script that executes VH-related functions, including playing speech and gestures. 
 * GazeController_IK: controls character gaze. Targets include any Unity GameObject and can be restricted to eyes, neck, and spine. 
 * SaccadeController: controls rapid eye movements. Patterns can be set to Listen, Talk and Think. 
 * FacialAnimationPlayer_Animator: controls facial animation. 
