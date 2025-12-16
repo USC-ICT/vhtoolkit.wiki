@@ -1,5 +1,5 @@
 # Unity Projects
-The VHToolkit consists of a Unity application that includes characters, nonverbal behavior generation, and nonverbal behavior realization, together with integrations to audio-visual sensing, speech recognition, natural language processing, and text-to-speech services. It comes with two sample Unity projects, for each of its main rendering pipelines:
+The Virtual Human Toolkit (VHToolkit) consists of a Unity application that includes characters, nonverbal behavior generation, and nonverbal behavior realization, together with integrations to audio-visual sensing, speech recognition, natural language processing, and text-to-speech services. It comes with two sample Unity projects, for each of its main rendering pipelines:
 * URP (Universal Rendering Pipeline): lower fidelity graphics that run on all platforms, including mobile and the web
 * HDRP (High Definition Rendering Pipeline): higher fidelity graphics that mainly run on desktops
 
@@ -45,7 +45,7 @@ Both packages automatically pull in dependent packages, including RIDE.Abstract 
 # Unity Download and Installation
 * Download and install the [Unity Hub](https://unity.com/unity-hub)
 * Run the Unity Hub and log in with a Unity account
-* Note there's not need to download a Unity version yet
+* Note there's no need to download a Unity version yet
 
 # Loading the Unity Project
 * Choose a project folder per the preferred rendering pipeline, either VHUnityHDRP or VHUnityURP
