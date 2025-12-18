@@ -35,7 +35,7 @@ pip install tf-keras==2.16.0
 When in the correct environment (conda activate sen_deepface_env), type:
 
 ```
-run DeepFace: python %CONDA_PREFIX%/Lib/site-packages/deepface/api/src/api.py  
+python %CONDA_PREFIX%/Lib/site-packages/deepface/api/src/api.py  
 ```
 
 # Test DeepFace in VHToolkit Unity Sample Project
