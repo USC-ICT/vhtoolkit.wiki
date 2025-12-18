@@ -15,7 +15,7 @@ This tutorial shows how to set up a local NLP solution that uses [Rasa](https://
 
 See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models) how to set up WSL.
 
-## Create a Conda environment
+## Create a Conda Environment
 Open a command line (Windows key + R > type ‘cmd’) and type:
 ```
 wsl ~
