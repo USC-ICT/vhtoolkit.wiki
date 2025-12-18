@@ -13,7 +13,7 @@ This tutorial shows how to set up a local sensing solution called [DeepFace](htt
 
 See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models) how to set up WSL.
 
-## Create a Conda environment
+## Create a Conda Environment
 Open a command line (Windows key + R > type ‘cmd’) and type:
 ```
 wsl ~
@@ -30,7 +30,7 @@ pip install deepface==0.0.92
 pip install tf-keras==2.16.0
 ```
 
-## Run DeepFace server
+## Run DeepFace Server
 
 When in the correct environment (conda activate sen_deepface_env), type:
 
@@ -38,7 +38,7 @@ When in the correct environment (conda activate sen_deepface_env), type:
 run DeepFace: python %CONDA_PREFIX%/Lib/site-packages/deepface/api/src/api.py  
 ```
 
-# Test DeepFace in VHToolkit Unity sample project
+# Test DeepFace in VHToolkit Unity Sample Project
 
 * Make sure the local DeepFace endpoint server is running following the instructions above  
 * In Unity, go to the Sensing debug menu  
