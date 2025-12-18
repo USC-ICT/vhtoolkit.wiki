@@ -49,7 +49,7 @@ To set these up as environment variables, open a separate Windows PowerShell, an
 In the correct Conda environment ('conda activate nlp_rasa_env'), type:
 
 ```
-cd rasa_vh_assistant
+cd rasa_vh
 pip install uv
 uv pip install rasa-pro --extra-index-url=https://europe-west3-python.pkg.dev/rasa-releases/rasa-pro-python/simple/
 rasa train
@@ -61,7 +61,7 @@ In the correct Conda environment ('conda activate nlp_rasa_env'), type:
 rasa run --enable-api --cors "*" --port 8080
 ```
 
-# Test Rasa in VHToolkit Unity sample project
+# Test Rasa in VHToolkit Unity Sample Project
 
 * Make sure the local Rasa endpoint server is running following the instructions above  
 * In Unity, go to the Main debug menu  
