@@ -6,7 +6,7 @@ This tutorial shows how to set up a local NLP solution that uses [Rasa](https://
 # Requirements
 * [GitHub account](https://github.com/signup)
 * Rasa Pro license key, to request from https://rasa.com/rasa-pro-developer-edition-license-key-request/
-* OpenAI license key, currently required as a fall back; see [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started)
+* OpenAI license key, currently required as a fallback; see [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started)
 * On Windows: Windows Subsystem for Linux ([WSL](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models))
 
 # Installation and Setup
