@@ -24,7 +24,7 @@ conda init
 conda activate nlp_rasa_env
 ```
 
-## Clone the Rasa VH configuration code
+## Clone the Rasa VH Configuration Code
 In the correct Conda environment ('conda activate nlp_rasa_env'), type:
 
 ```
