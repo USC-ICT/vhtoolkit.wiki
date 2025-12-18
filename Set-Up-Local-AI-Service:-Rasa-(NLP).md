@@ -28,7 +28,7 @@ conda activate nlp_rasa_env
 In the correct Conda environment ('conda activate nlp_rasa_env'), type:
 
 ```
-git clone https://github.com/USC-ICT/rasa_vh_assistant
+git clone https://github.com/USC-ICT/rasa_vh
 ```
 
 ## Set Up License Key Environment Variables
