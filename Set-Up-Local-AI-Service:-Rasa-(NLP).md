@@ -38,12 +38,7 @@ export RASA_LICENSE=<your-rasa-key>
 export OPENAI_API_KEY=<your-openai-key
 ```
 
-To set these up as environment variables, open a separate Windows PowerShell, and type:
-```
-[System.Environment]::SetEnvironmentVariable('RASA_LICENSE', '<your-rasa-key>' ,'USER')
-[System.Environment]::SetEnvironmentVariable('OPENAI_API_KEY', '<your-openai-key' ,'USER')
-```
-
+To set these up as environment variables, add the above statements to your bash script (e.g., 'nano ~/.bashrc').
 
 ## Install Rasa
 In the correct Conda environment ('conda activate nlp_rasa_env'), type:
@@ -56,7 +51,7 @@ rasa train
 ```
 
 ## Run Rasa
-In the correct Conda environment ('conda activate nlp_rasa_env'), type:
+In the correct Conda environment ('conda activate nlp_rasa_env') and in the correct folder ('cd rasa_vh'), type:
 ```
 rasa run --enable-api --cors "*" --port 8080
 ```
