@@ -15,17 +15,18 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 
 1. Open the SampleScene of the respective project. 
 2. Select the prefab of the imported CC character.
-3. Animator, set Controller to CCMaleAvatarController or CCFemaleAvatarController (refer to steps in the next section for "Override" controller) and set Avatar to CC_Default_AvatarAvatar
+3. Animator, set Controller to CCMaleAnimationController or CCFemaleAnimationController and set Avatar to the default associated with the .fbx.
 4. Add the following components:
-   * VH Character Profile (add voice(s), NonverbalBehaviorGeneratorSystemCCFemale or Male, and custom prompt)
-   * Mecanim Character (set Starting Posture and Voice Name)
+   * VH Character Profile, add voice(s), NonverbalBehaviorGeneratorSystemCCFemale or Male, and custom prompt
+   * Mecanim Character, set Starting Posture and Voice Name
    * Gaze Controller_IK
-   * Facial Animation Player_Animator (not currently working; however, set Animator to the current CC prefab)
-   * Head Controller (set Neck Transform Name to current CC prefab transform, e.g. CC_Base_Head; Nod Amplifer as 10)
-   * Blink Controller (set Eye Lid Controller Params values according to current CC, e.g., 045_blink_lf and 045_blink_rf) 
-   * Saccade Controller (set Eye Transform Names according to current CC, e.g., CC_Base_L_Eye and CC_Base_R_Eye; Mode -> Listen, Magnitude Scalar as 0.6; expand and ensure Eye Transform Name, Is Inverted -> Off) 
+   * Facial Animation Player_BlendShape; ensure Viseme Modifiers and Viseme To Blend Shape Mapping values filled out completely. Refer to captures in the following section.
+   * Head Controller, set Neck Transform Name to current CC prefab transform; e.g. CC_Base_Head; Nod Amplifer as 10
+   * Blink Value Provider, set Eye Lid Controller Params values according to current CC; e.g., 045_blink_lf and 045_blink_rf
+   * Eyelid Controller_Blend Shapes, set Dependencies Blink Controller and Gaze Provider values to current CC prefab. Ensure Eyelid Blend Shape Mapping values filled out completely. Refer to captures in the following section.
+   * Saccade Controller, set Eye Transform Names according to current CC, e.g., CC_Base_L_Eye and CC_Base_R_Eye; Mode -> Listen, Magnitude Scalar as 0.6; expand and ensure Eye Transform Name, Is Inverted -> Off
    * Generic Male Adult Gesture Map
-   * BML Event Handler (set Character Controller to MechanimManager (in scene) and Cutscene Prefab to Cutscene01; Trim BML Timing When Parsing -> Off)
+   * BML Event Handler, set Character Controller to MechanimManager (in scene) and Cutscene Prefab to Cutscene01; Trim BML Timing When Parsing -> Off
 
    Optional:
    * Animator Messenger
@@ -35,31 +36,33 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 
    Note: Refer to values used for the component fields in the reference images that follow of an example CC virtual human.
 
-6. Ensure changes saved.
-7. Drag prefab into scene at approximate location of Civilian Kevin; disable Civilian Kevin object in scene.
-8. Play scene and test the virtual human's capabilities and dialogue.
+6. In the CC prefab Animator component, select the Avatar to find it within the Project pane and select it. 
+   * Click Configure Avatar
+   <img width="573" height="121" alt="Avatar_Mapping" src="https://github.com/user-attachments/assets/1aad386a-ca5e-4c5f-ad4c-a0afba869caa" />
+   
+   * Under Mapping, select Head
+   * Select the Jaw field and clear the transform by selecting None
 
-# Character Creator 5 VH Additional Steps
+   <img width="571" height="645" alt="Avatar_Mapping_1" src="https://github.com/user-attachments/assets/eb3a1cd6-87b5-453f-a3b6-eb6ca0f8399e" />
 
-New CC5 characters may have additional brow, eye lash and facial hair child layers inside the FBX which include blend shapes but do not animate by default with the corresponding Animator Controller. Instead, an "Override" Animator Controller with specific assets must be setup for the character. 
+   * Click Apply then Done to exit the configuration screen
+  
+   Note: These steps are necessary to ensure the jaw remains closed by default for idle animations. 
 
-<img width="555" height="875" alt="Unity_Ride_Visemes" src="https://github.com/user-attachments/assets/f146c24c-f8fb-4085-a81a-22886414bd22" />
-
-1. Top menu, select Ride > Visemes
-2. In the Visemes window, drag the desired CC5 asset prefab to the Character Root field (e.g. ccJohn)
-3. Ensure Output Folder path is correct to save generated assets
-3. Drag the associated base Animator Controller to the window (e.g. CCMaleAnimatorController)
-4. Click Generate All to generate all the face shapes specific to this character, using all the skinned mesh renderers present on this character (attachments, beards, etc.)
-5. Click Create Override Controller to generate the override mentioned above and assign it to the prefab.
-<img width="558" height="438" alt="Unity_Controller_Override" src="https://github.com/user-attachments/assets/fe70026d-0840-49b1-98b8-a38ebb3403b7" />
+7. Ensure all changes saved.
+8. Drag CC prefab into scene at approximate location of Civilian Kevin; disable Civilian Kevin object in scene.
+9. Play scene and test the CC virtual human's capabilities and dialogue.
 
 # Reference Images
 
 Refer to the components and their values in the reference images below for successful setup of an example CC virtual human prefab.
 
-<img width="626" height="1262" alt="CC_VH_Components1" src="https://github.com/user-attachments/assets/867af9a9-605a-4c37-a6f3-b701b210e4b6" />
+<img width="628" height="1176" alt="VH_CC_Inspector_01" src="https://github.com/user-attachments/assets/dc397354-88dd-4d0a-940f-c5a1c913a590" />
 
-<img width="627" height="1321" alt="CC_VH_Components2" src="https://github.com/user-attachments/assets/c76926fa-e089-43d4-82ff-348f167fc26e" />
+<img width="620" height="2185" alt="VH_CC_Inspector_02-Full" src="https://github.com/user-attachments/assets/d40539fd-e4e7-4780-82cb-139a8fc6ca33" />
 
-<img width="627" height="1175" alt="CC_VH_Components3" src="https://github.com/user-attachments/assets/ad2e1cfd-064e-49b9-8a38-75fbb651aec5" />
+<img width="627" height="1265" alt="VH_CC_Inspector_03" src="https://github.com/user-attachments/assets/36cda729-0eed-4303-bf79-e38668b9a6f3" />
+
+<img width="630" height="943" alt="VH_CC_Inspector_04" src="https://github.com/user-attachments/assets/57cb6ac3-7c86-4032-bd9d-da91bd827354" />
+
 
