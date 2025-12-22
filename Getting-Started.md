@@ -49,8 +49,9 @@ Both packages automatically pull in dependent packages, including RIDE.Abstract 
 
 # Loading the Unity Project
 * Choose a project folder per the preferred rendering pipeline, either VHUnityHDRP or VHUnityURP
-* In the main project folder, run runUnity.bat 
+* In the main project folder, run 'runUnity.bat' for Windows, or 'runUnity.sh' for MacOS
   * Note that this automatically downloads the proper version of Unity if it has not yet been installed
+  * Note that for MacOS, this requires Mono. To install Mono, first install [Brew](https://brew.sh), then from a terminal type 'brew install mono'
 * Open and Play the main scene, Assets/Scenes/SampleScene
 
 # Navigating the SampleScene
