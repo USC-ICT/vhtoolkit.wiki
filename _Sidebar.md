@@ -8,6 +8,8 @@
 * [Natural Language Processing (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Natural-Language-Processing-(NLP))
 * [Nonverbal Behavior Generation](https://github.com/USC-ICT/vhtoolkit/wiki/NonVerbal-Behavior-Generator-(NVBG))
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
+# Multi-Platform Support
+* [Augmented & Virtual Reality (AR & VR)](https://github.com/USC-ICT/vhtoolkit/wiki/Augmented-&-Virtual-Reality-(AR-&-VR))
 # Tools
 * [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu)
 * [Timeline Editor](https://github.com/USC-ICT/vhtoolkit/wiki/Timeline-Editor)
