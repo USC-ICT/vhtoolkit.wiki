@@ -76,7 +76,7 @@ This page describes how to set up the Quest for development with the VHToolkit. 
 ## Run Example
 
 Initial Unity setup:
-
+* Get the VHUnityAR project
 * In File \> Build Profiles:  
   * Set the profile to Android and switch platform  
   * Select your connected headset as the Run Device  
@@ -107,6 +107,17 @@ There are three ways to run the scene:
 * The VHToolkit uses the Meta XR All-in-One SDK:  
   * For your own project, either adapt the provided SampleScene, or create a new project and get the SDK from the package manager or Unity Asset Store: [https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657?srsltid=AfmBOorzQu9fm8csh1O\_3scPXhQYXjbCloyM4LuJdubd\_0MVyrS8TGLI](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657?srsltid=AfmBOorzQu9fm8csh1O_3scPXhQYXjbCloyM4LuJdubd_0MVyrS8TGLI)   
   * Once installed, there will be a Meta menu at the top of the Unity Editor. From there, review Tools \> Project \> Building Blocks to see a suite of commonly used functionalities that you can add to your project  
+* The VHUnityAR Unity project is set up as follows:
+  * Flow:
+    * ScenePlacementController.cs enables the user to point and click on a surface and then spawns the DemoObjects prefab, which contains all characters, UI, and supporting systems
+    * Once DemoObjects is spawned, main control is governed by the DemoControllerAR script, which inherits from DemoControllerBase, where all VH systems are set up
+  * Locations:
+    * The ScenePlacementController game object can be found in the Hierarchy under XR > [BuildingBlock] Camera Rig > [BuildingBlock] OVRInteractionComprehensive > RightInteractions > Interactors > Controller > ControllerRayInteractor > ControllerPointerPose
+    * The character selection buttons are under XR > [BuildingBlock] Camera Rig > [BuildingBlock] OVRInteractionComprehensive > OVRLeftControllerVisual > OVRControllerPrefab > Canvas_CharacterSelection
+    * The DemoObjects prefab is not in the hierarchy, but gets spawned; it can be found in Assets\Prefabs
+    * All characters are part of the DemoObjects prefab
+    * The main XR C# scripts are in Assets\Scripts; shared VH scripts are in Assets\VHShared\Scripts
+    * Core VH AI systems are part of the RIDE Cognition and RIDE VH packages
 * For logging and debugging through logs, either use:  
   * For when running from the Unity Editor:   
     * Enable Android Logcat: top menu \> Window \> Analysis \> Android Logcat  
