@@ -10,6 +10,7 @@
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
 # Multi-Platform Support
 * [Augmented & Virtual Reality (AR & VR)](https://github.com/USC-ICT/vhtoolkit/wiki/Augmented-&-Virtual-Reality-(AR-&-VR))
+* [Mobile: Android](https://github.com/USC-ICT/vhtoolkit/wiki/Mobile:-Android)
 # Tools
 * [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu)
 * [Timeline Editor](https://github.com/USC-ICT/vhtoolkit/wiki/Timeline-Editor)
