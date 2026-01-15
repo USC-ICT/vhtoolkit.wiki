@@ -15,7 +15,7 @@ To run the provided VHToolkit sample on the Quest, the APK file (binary / execut
 
 * Ensure your Quest has Developer Mode enabled via the Quest Horizon mobile app  
   * Note, you may need to update to a developer Meta account for the existing account associated with the app and headset.  
-* Download the VHToolkit APK from the GitHub Release page  
+* Download the VHToolkit APK from the [Release page](https://github.com/USC-ICT/vhtoolkit/releases)  
 * Download and install SideQuest Advanced Installer onto PC: [SideQuest](https://sidequestvr.com/setup-howto)  
   * Note: you can decline the creation of a SideQuest account  
   * Note: relaunch the app if it hangs on update with first launch  
