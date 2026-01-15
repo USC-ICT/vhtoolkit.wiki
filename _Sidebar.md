@@ -11,6 +11,7 @@
 # Multi-Platform Support
 * [Augmented & Virtual Reality (AR & VR)](https://github.com/USC-ICT/vhtoolkit/wiki/Augmented-&-Virtual-Reality-(AR-&-VR))
 * [Mobile: Android](https://github.com/USC-ICT/vhtoolkit/wiki/Mobile:-Android)
+* [Mobile: iOS](https://github.com/USC-ICT/vhtoolkit/wiki/Mobile:-iOS)
 # Tools
 * [Debug Menu](https://github.com/USC-ICT/vhtoolkit/wiki/Debug-Menu)
 * [Timeline Editor](https://github.com/USC-ICT/vhtoolkit/wiki/Timeline-Editor)
