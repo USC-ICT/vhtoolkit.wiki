@@ -32,7 +32,7 @@ If you have any permission issues, it may be helpful to set up the headset fully
 * For first time use, grant permissions to use Spatial Data and the Microphone.  
 * The sample starts with a laser pointer from the right controller. Point it at any flat real world surface and the pointer should turn green. Pull the trigger to spawn the character.  
 * With the right controller, point at any of the pre-populated questions on the left, and pull the trigger to ask that questions.  
-* To use speech recognition to talk to the character directly, point to the lowest button, Talk to Character, and pull the trigger. You don’t need to keep holding the trigger. The system will automatically detect when you are done speaking. After the character answers, point and click again to say something else.  
+* To use speech recognition to talk to the character directly, either 1) point to the lowest button, Talk to Character, and pull the trigger, or 2) push the Y button on the left controller. You don’t need to keep holding the trigger or button. The system will automatically detect when you are done speaking. After the character answers, point and click (or push Y) again to say something else.  
 * To move the character in the environment, hold both the trigger and the grip button on the right controller, point towards the new location, and release both.  
 * To select a different character, hold up the left controller, and point towards one of the character portraits with the right controller, and pull the right trigger. To spawn the Army version of Kevin instead of the civilian version, press the X button on the left controller while selecting him.
 
