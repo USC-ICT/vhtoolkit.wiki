@@ -24,4 +24,5 @@ RIDE TTS Systems’ main functions are:
 * Audio-files may take some time to appear in the Unity editor; it is advised to force asset database refresh
 
 # Known Issues
-N/A
+* The VHToolkit may only support a subset of the features offered by the external TTS API. For adding more control over the TTS request or to see alternative methods of sending and receiving information, see the external documentation (e.g., for ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech). 
+* Similarly, the VHToolkit typically sends the agent text as-is to the external TTS service, which may offer more fine-grained control: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices
