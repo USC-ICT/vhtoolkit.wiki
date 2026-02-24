@@ -5,24 +5,30 @@ Generate character speech audio files from text.
 RIDE Cognition package:
 * AWSPollyTextToSpeechSystem
 * ElevenLabsTextToSpeechSystem
-
-3rd Party Services: [Amazon Polly](https://docs.aws.amazon.com/polly/) & [ElevenLabs](https://elevenlabs.io/) for generation of audio, [FaceFX](https://facefx.com/) for generation of lipsync information 
+* TextToSpeechSystemAzure
 
 # Approach
-Text-to-speech (TTS) can be used offline to create placeholder or final content, or in real-time to create dynamic speech using natural language processing. The character speech is sent to a 3rd party provider, together with a voice name. The resulting audio is processed further.
+TTS is used to create real-time character speech. The to be spoken text, together with a voice ID, is sent to a 3rd party provider. The resulting audio is processed, including the creation of a lipsync schedule.
 
-## Real-Time
-RIDE TTS Systems’ main functions are:
-* SystemInit(): Set up 3rd party services credential through the RIDE config system, requests available voices, and sets the viseme mapping to match visemes to that of FaceFX (the basis of VH lip-sync setup)
-* StartTextToSpeechGeneration(): requests audio per the provided text and voice
-* GenerateAudioSpeechMap(): requests timing information in order to generate lipsync schedule 
+Main developer functions:
+* Get Available Voices
+  * m_currentTTS.GetAvailableVoices()
+  * At startup, each system will query what voices are available for the key provided
+  * This may take a few seconds to receive the response, so results may not be available immediately
+* Generate Text to Speech
+  * m_currentTTS.CreateTextToSpeech(currentVoice, m_inputText, audioFilePath => {  Debug.Log(audioFilePath) });
+  * The callback provided will be called when the system finishes generating the audio file. The audioFilePath parameter will contain the location of the audio file. If the system is cloud based (WebGL), the audioFilePath will be a S3 bucket location.
+* Generate Speech and Lipsync schedule
+  * m_currentTTS.CreateTextToSpeech(currentVoice, m_inputText, (string lipsyncXML, string audioFilePath) => {Debug.Log(lipsyncXML, audioFilePath)});
+  * lipsyncXML will contain the lipsync schedule that can be used with character lipsync
+
+VHToolkit supports [Amazon Polly](https://docs.aws.amazon.com/polly/), [ElevenLabs](https://elevenlabs.io/), and [Azure Text to Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech). These all require a key, see [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started).
+
+Polly and Azure provide both audio and a phoneme schedule. The phonemes (individual sounds) are mapped to visemes (character mouth shapes) to create a lipsync schedule. ElevenLabs only provides audio, therefore, the speech text is also sent to Azure to receive an approximate phoneme schedule. As this does not match the ElevenLabs audio exactly, there is a trade-of in getting higher quality audio, but lower quality lip syching. We are in the process of exploring options to improve lipsych quality. 
 
 # Limitations
-* Amazon Polly and ElevenLabs require dedicated user accounts and subscriptions
-  * Note that any API keys are provided for demonstration purposes only; please replace them with custom keys for any other purposes. See https://ride.ict.usc.edu/support/documentation/config-file/ for details.
-* TTS voices require a phoneme/viseme schedule in order to be used for real-time lip sync
-* Audio-files may take some time to appear in the Unity editor; it is advised to force asset database refresh
+* Pre-recorded audio (e.g., actor) can be pre-processed for lipsynching and optional nonverbal behavior generation. The VHtoolkit uses [FaceFX](https://facefx.com/) for generation of lipsync information. Currently, no end-to-end example is included; please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you need this use case.  
 
 # Known Issues
-* The VHToolkit may only support a subset of the features offered by the external TTS API. For adding more control over the TTS request or to see alternative methods of sending and receiving information, see the external documentation (e.g., for ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech). 
+* The VHToolkit may only support a subset of the features offered by the external TTS API. For adding more control over the TTS request or to see alternative methods of sending and receiving data, see the external documentation (e.g., for ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech). 
 * Similarly, the VHToolkit typically sends the agent text as-is to the external TTS service, which may offer more fine-grained control: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices
