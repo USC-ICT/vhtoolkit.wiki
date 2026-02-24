@@ -26,7 +26,7 @@ Other configuration settings:
 * RecognizedSpeech: gets the most recently recognized speech.
 * SelectedMicrophone: gets the name of the currently selected microphone.
 * SetMicrophone: sets the microphone to be used for input, by name.
-** Note that some implementations do not support changing the microphone
+  * Note that some implementations do not support changing the microphone
 
 ## Implementations 
 
