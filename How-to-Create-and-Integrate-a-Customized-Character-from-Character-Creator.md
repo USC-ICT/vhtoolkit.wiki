@@ -25,7 +25,7 @@ If new to Character Creator, please review the official [Reallusion Courses](htt
 
 7. Export with settings below (click the gear icon at the top to see all settings): 
    * File/Export/FBX/ClothedCharacter  
-<img width="1203" height="869" alt="image" src="https://github.com/user-attachments/assets/86935846-42db-435d-8abc-06eb26bfb02c" />
+<img width="1205" height="879" alt="image" src="https://github.com/user-attachments/assets/01476c16-ee9c-4088-9d57-ba12c56296cd" />
 
    * Target Tool Preset: Select Unity 3D and FBX Options, Mesh
    * Other Settings: Ensure options checked as in the image; *Use Subdivided Mesh* checked to apply smoothing to the exported assets
