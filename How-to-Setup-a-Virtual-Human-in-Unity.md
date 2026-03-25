@@ -57,7 +57,7 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 
 Refer to the components and their values in the reference images below for successful setup of an example CC virtual human prefab.
 
-<img width="628" height="1176" alt="VH_CC_Inspector_01" src="https://github.com/user-attachments/assets/dc397354-88dd-4d0a-940f-c5a1c913a590" />
+<img width="628" height="1278" alt="VH_CC_Inspector_01_New" src="https://github.com/user-attachments/assets/001b160e-1c74-416b-93c1-75ef25d3b501" />
 
 <img width="620" height="2185" alt="VH_CC_Inspector_02-Full" src="https://github.com/user-attachments/assets/d40539fd-e4e7-4780-82cb-139a8fc6ca33" />
 
