@@ -17,9 +17,9 @@ Setup a custom virtual human using an imported [Character Creator](https://www.r
 2. Select the prefab of the imported CC character.
 3. Animator, set Controller to CCMaleAnimationController or CCFemaleAnimationController and set Avatar to the default associated with the .fbx.
 4. Add the following components:
-   * VH Character Profile, add voice(s), NonverbalBehaviorGeneratorSystemCCFemale or Male, and custom prompt
+   * VH Character Profile, add voice(s), NonverbalBehaviorGeneratorSystemCCFemale or Male (scene object), and custom prompt
    * Mecanim Character, set Starting Posture and Voice Name
-   * Gaze Controller_IK
+   * Gaze Controller_IK, modify Gaze Offset values per character; enable Debug Draw Gaze (and enable Gizmos in Unity Game view) to visualize eye gaze direction at run-time for debugging purposes
    * Facial Animation Player_BlendShape; ensure Viseme Modifiers and Viseme To Blend Shape Mapping values filled out completely. Refer to captures in the following section.
    * Head Controller, set Neck Transform Name to current CC prefab transform; e.g. CC_Base_Head; Nod Amplifer as 10
    * Blink Value Provider, set Eye Lid Controller Params values according to current CC; e.g., 045_blink_lf and 045_blink_rf
