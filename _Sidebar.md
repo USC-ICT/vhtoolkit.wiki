@@ -21,6 +21,7 @@
 * [Asset Bundles](https://github.com/USC-ICT/vhtoolkit/wiki/Asset-Bundles)
 # Tutorials
 * [Create a New Character in Character Creator](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Create-and-Integrate-a-Customized-Character-from-Character-Creator)
+* [Set up a New Virtual Human in Unity (Semi-Automated)](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-(Semi%E2%80%90Automated))
 * [Set up a New Virtual Human in Unity](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity)
 * [Install Windows Subsystem for Linux (WSL)](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models)
 * [Set up a Local AI Service: DeepFace (Sensing)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-DeepFace-(Sensing))
