@@ -54,7 +54,7 @@ Utilize the CC Character Setup automation tool to quickly setup a custom virtual
 
 # Troubleshooting
 
-* Refer to the [How to Setup a Virtual Human in Unity (Manual)](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity) tutorial for more details on the VH components and recommended values. 
+* Refer to the [How to Setup a Virtual Human in Unity - Manual](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-%E2%80%90-Manual) tutorial for more details on the VH components and recommended values. 
 
 * If the jaw of the CC VH remains open during idle animations at run-time, remove the bone reference from the avatar definition using the following steps: 
 
