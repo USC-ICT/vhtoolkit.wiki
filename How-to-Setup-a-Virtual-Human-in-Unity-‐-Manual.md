@@ -2,6 +2,8 @@
 
 Setup a custom virtual human using an imported [Character Creator](https://www.reallusion.com/character-creator/) asset in the SampleScene of the VHUnityHDRP or VHUnityURP project.
 
+Note, this page outlines the manual approach to perform this task. Refer to the new semi-automated process to quickly integrate a CC VH in projects described in [How to Setup a Virtual Human in Unity - Automated](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-(Automated) ).
+
 # Requirements
 
 * Latest [VHToolkit release](https://github.com/USC-ICT/vhtoolkit/releases) with Unity VHUnityHDRP or VHUnityURP project.
