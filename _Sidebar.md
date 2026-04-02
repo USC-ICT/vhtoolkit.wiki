@@ -21,8 +21,8 @@
 * [Asset Bundles](https://github.com/USC-ICT/vhtoolkit/wiki/Asset-Bundles)
 # Tutorials
 * [Create a New Character in Character Creator](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Create-and-Integrate-a-Customized-Character-from-Character-Creator)
-* [Set up a New Virtual Human in Unity - Automated](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-%E2%80%90-Automated)
-* [Set up a New Virtual Human in Unity - Manual](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-%E2%80%90-Manual)
+* [Set up a New VH in Unity - Automated](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-%E2%80%90-Automated)
+* [Set up a New VH in Unity - Manual](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity-%E2%80%90-Manual)
 * [Install Windows Subsystem for Linux (WSL)](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models)
 * [Set up a Local AI Service: DeepFace (Sensing)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-DeepFace-(Sensing))
 * [Set up a Local AI Service: Rasa (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP))
