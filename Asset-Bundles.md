@@ -2,7 +2,7 @@
 
 The Asset Catalog Editor and Asset Loading System Asset Bundles provide a modular pipeline for managing, building, and dynamically loading asset bundles in Unity. It replaces Unity Addressables with a custom, scriptable, and local/remote configurable alternative that is convenient when working with multiple catalogs of varying configurations. 
 
-Asset bundles are set up in the two supporting Unity projects (VHUnityHDRP-Assetsand VHUnityURP-Assets), for use in end-user facing projects, like the two provided examples: VHUnityHDRP and VHUnityURP.
+Asset bundles are set up in the two supporting Unity projects (VHUnityHDRP-Assets and VHUnityURP-Assets), for use in end-user facing projects, like the two provided examples: VHUnityHDRP and VHUnityURP.
 
 # Organization
 
@@ -21,7 +21,7 @@ Runtime Layer (AssetLoadingSystemAssetBundles):
 
 # Approach
 
-* Assets are manually assigned to named groups in the AssetCatalogEditor window.  
+* Assets are manually assigned to named groups in the AssetCatalogEditor window.
 * Asset metadata (bundle name, labels, local/remote path prefixes) is serialized into JSON during the build process.  
 * Each group generates its own catalog.json and set of bundles.  
 * Bundles.hashes is used to track changes for the assets being built to avoid rebuilding assets that have not changed.  
