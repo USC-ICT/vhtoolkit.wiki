@@ -46,3 +46,6 @@ If new to Character Creator, please review the official [Reallusion Courses](htt
 6. Click *Build Materials* button to process the shaders and materials
    * Note: Hair assets may appear white and shiny depending on Unity’s lighting settings. To fix this, select the material of the affected asset and enable *Receive SSR Transparent*
 7. Once complete, the character folder now contains several new sub folders, including Prefabs, in which the new character's prefab can be found. This prefab is the basis for turning the character art model into an interactive virtual human, see [the next tutorial](https://github.com/USC-ICT/vhtoolkit/wiki/How-to-Setup-a-Virtual-Human-in-Unity).
+
+# Known Issues
+* Some versions of the Reallusion Unity plugin (CCiC Tools) have a bug where one of the eyes is being driven incorrectly. This results in being cross-eyed when playing saccades. The workaround is to turn off the BoneDrive component in the character prefab, part of the Body game object.
