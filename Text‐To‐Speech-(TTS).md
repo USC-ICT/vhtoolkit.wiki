@@ -31,4 +31,5 @@ Polly and Azure provide both audio and a phoneme schedule. The phonemes (individ
 
 # Known Issues
 * The VHToolkit may only support a subset of the features offered by the external TTS API. For adding more control over the TTS request or to see alternative methods of sending and receiving data, see the external documentation (e.g., for ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech). 
-* Similarly, the VHToolkit typically sends the agent text as-is to the external TTS service, which may offer more fine-grained control: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices
+* Similarly, the VHToolkit typically sends the agent text as-is to the external TTS service, which may offer more fine-grained control: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices. 
+* Some ElevenLabs voices produce gibberish with models Flash V2.5 and Turbo V2.5, especially with short sentences that contain commas (e.g., character introducing themselves). Turning up the Stability may help reduce this. Alternatively, choose a different voice or different model. Note that different models may be slower and less suitable for real-time interactions.
