@@ -24,10 +24,10 @@ Main developer functions:
 
 VHToolkit supports [Amazon Polly](https://docs.aws.amazon.com/polly/), [ElevenLabs](https://elevenlabs.io/), and [Azure Text to Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech). These all require a key, see [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started).
 
-Polly and Azure provide both audio and a phoneme schedule. The phonemes (individual sounds) are mapped to visemes (character mouth shapes) to create a lipsync schedule. ElevenLabs only provides audio, therefore, the speech text is also sent to Azure to receive an approximate phoneme schedule. As this does not match the ElevenLabs audio exactly, there is a trade-of in getting higher quality audio, but lower quality lip syching. We are in the process of exploring options to improve lipsych quality. 
+Polly and Azure provide both audio and a phoneme schedule. The phonemes (individual sounds) are mapped to visemes (character mouth shapes) to create a lipsync schedule. ElevenLabs only provides audio and timing for each letter of a word. This gets run through [IPA Dict](https://github.com/open-dict-data/ipa-dict) to get a phoneme schedule. For unknown words, the phoneme schedule is estimated.  
 
 # Limitations
-* Pre-recorded audio (e.g., actor) can be pre-processed for lipsynching and optional nonverbal behavior generation. The VHtoolkit uses [FaceFX](https://facefx.com/) for generation of lipsync information. Currently, no end-to-end example is included; please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you need this use case.  
+* Pre-recorded audio (e.g., actor) can be pre-processed for lipsynching and optional nonverbal behavior generation. The VHToolkit uses [FaceFX](https://facefx.com/) for generation of lipsync information. Currently, no end-to-end example is included; please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you need this use case.  
 
 # Known Issues
 * The VHToolkit may only support a subset of the features offered by the external TTS API. For adding more control over the TTS request or to see alternative methods of sending and receiving data, see the external documentation (e.g., for ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech). 
