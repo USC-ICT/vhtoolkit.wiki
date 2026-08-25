@@ -2,7 +2,7 @@
 
 iOS app development and deployment is tightly controlled by Apple. It requires a Mac, [Xcode](https://developer.apple.com/xcode), and an [Apple developer account / membership](https://developer.apple.com/support/compare-memberships). The free membership allows local, on-device testing. Broader testing requires the paid membership, which grants access to the [App Store Connect](https://appstoreconnect.apple.com) suite of services, including deployment through the [TestFlight](https://developer.apple.com/testflight) app. 
 
-With these restrictions in place, we are unable to provide an iOS binary version of the VHToolkit sample through GitHub. Please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) directly if you are interested in testing out the iOS version.
+Try the VHToolkit Mobile iPhone app from the [Apple App Store](https://apps.apple.com/za/app/vhtoolkit-mobile/id6737787323).
 
 The iOS version of the VHToolkit uses the VHUnityURP Unity project.
 
