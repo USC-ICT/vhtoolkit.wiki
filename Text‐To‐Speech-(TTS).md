@@ -28,15 +28,15 @@ Main developer functions:
   * m_currentTTS.CreateTextToSpeech(currentVoice, m_inputText, (string lipsyncXML, string audioFilePath) => {Debug.Log(lipsyncXML, audioFilePath)});
   * lipsyncXML will contain the lipsync schedule that can be used with character lipsync
 
-## Cloud
+## Cloud Services
 
 VHToolkit supports [Amazon Polly](https://docs.aws.amazon.com/polly/), [ElevenLabs](https://elevenlabs.io/), [Azure Text to Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech), and [Gemini TTS](https://docs.cloud.google.com/text-to-speech/docs/gemini-tts). These all require a key, see [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started).
 
 Polly and Azure provide both audio and a phoneme schedule. The phonemes (individual sounds) are mapped to visemes (character mouth shapes) to create a lipsync schedule. ElevenLabs only provides audio and timing for each letter of a word. This gets run through [IPA Dict](https://github.com/open-dict-data/ipa-dict) to get a phoneme schedule. For unknown words, the phoneme schedule is estimated.  
 
-## Local
+## Local Services
 
-Windows provides native TTS. Piper, XTTS, and Kokoro are local end points running as Docker containers. [Install Docker](https://docs.docker.com/engine/install/) and run the load and unload scripts from the \Services folder. Windows requires [WSL](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models). Kokoro is the preferred local option. XTTS supports voice cloning. Piper is a basic integration example.
+Windows provides native TTS. Piper, XTTS, and Kokoro are local end points running as Docker containers. Use the load and unload scripts in \RideServices\Services. See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Services-with-Docker) for setup details. Kokoro is the preferred local option. XTTS supports voice cloning. Piper is a basic integration example.
 
 # Limitations
 * Pre-recorded audio (e.g., actor) can be pre-processed for lipsynching and optional nonverbal behavior generation. The VHToolkit uses [FaceFX](https://facefx.com/) for generation of lipsync information. Currently, no end-to-end example is included; please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you need this use case.  
