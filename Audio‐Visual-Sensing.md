@@ -38,7 +38,7 @@ Each has their own Request and Response definitions that are more specialized th
    }
 ```
 
-## Local 
+## Local Services
 
 Use the load and unload scripts in \RideServices\Services for OpenFace 3.0. See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Services-with-Docker) for setup details.
 
