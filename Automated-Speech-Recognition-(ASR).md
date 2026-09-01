@@ -30,7 +30,7 @@ Other configuration settings:
 
 ## Implementations 
 
-### Cloud
+### Cloud Services
 
 Includes Azure Speech, OpenAI Realtime, ElevenLabs, and Gemini. These cloud services can be used on most hardware platforms and OS’s. All except for Azure Speech use a REST API. 
 
