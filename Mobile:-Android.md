@@ -4,6 +4,10 @@
 
 * Recent Android phone with the ability to side load custom APKs
 
+## Google Play Store
+
+Download the Android app from the [Google Play Store](https://play.google.com/store/apps/details?id=edu.usc.ict.ridevh&hl=en_US).
+
 ## Install Example / Side Load APK
 
 To run the provided VHToolkit sample on an Android phone, the APK file (binary / executable) needs to be side loaded. The specifics are different for different phones. Broadly speaking:
