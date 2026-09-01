@@ -4,8 +4,12 @@ Process user video (e.g., webcam) and optional audio to extract features. Can be
 
 # Organization
 
-* Cloud: [AWS Rekognition REST service](https://aws.amazon.com/rekognition).    
-* Local: endpoint for [DeepFace](https://github.com/serengil/deepface), an open source face recognition and facial attribute analysis (age, gender, emotion and race) framework for python, wrapping state-of-the-art models. 
+* Cloud: 
+  * [AWS Rekognition REST service](https://aws.amazon.com/rekognition), requires API key
+  * [Azure Face](https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity), requires API key. Not publicly available, requires permission for access
+* Local: 
+  * Endpoint for [OpenFace](https://github.com/CMU-MultiComp-Lab/OpenFace-3.0), a comprehensive toolkit for facial feature extraction, supporting face landmark detection, action unit detection, emotion recognition, and gaze estimation.
+  * Endpoint for [DeepFace](https://github.com/serengil/deepface), an open source face recognition and facial attribute analysis (age, gender, emotion and race) framework for python, wrapping state-of-the-art models. 
 
 # Approach
 
@@ -33,6 +37,10 @@ Each has their own Request and Response definitions that are more specialized th
        m_uiEmotions.text = "Surprise: " + r.surprise;  
    }
 ```
+
+## Local 
+
+Use the load and unload scripts in \RideServices\Services for OpenFace 3.0. See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Services-with-Docker) for setup details.
 
 # Usage
 
