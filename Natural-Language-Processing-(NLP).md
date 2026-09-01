@@ -76,7 +76,7 @@ To add your own API keys to the VHToolkit, in Unity:
 ## Local Services
 For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). 
 
-Most local services run as Docker containers. [Install Docker](https://docs.docker.com/engine/install/) and then run the load and unload scripts from the \Services folder (e.g., ollama, vllm). Windows requires [WSL](https://github.com/USC-ICT/vhtoolkit/wiki/Install-Windows-Subsystem-for-Linux-(WSL)-to-use-Local-AI-Models).
+Most local services run as Docker containers. Use the load and unload scripts in \RideServices\Services for Ollama and vLLM See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Services-with-Docker) for setup details.
 
 To set up a dedicated local Rasa service, see [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP)) for instructions on how to set up [Rasa](https://rasa.com).
 
