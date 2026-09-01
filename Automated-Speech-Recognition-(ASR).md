@@ -30,9 +30,11 @@ Other configuration settings:
 
 ## Implementations 
 
-### Microsoft Azure Speech
+### Cloud
 
-Cloud service that can be used on most hardware platforms and OS’s. VHToolkit has two implementations:
+Includes Azure Speech, OpenAI Realtime, ElevenLabs, and Gemini. These cloud services can be used on most hardware platforms and OS’s. All except for Azure Speech use a REST API. 
+
+For Azure Speech, VHToolkit has two implementations:
 * Most platforms use SpeechRecognitionSystemAzure, which uses the [MS Speech SDK](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-sdk). See this [GitHub sample](https://github.com/Azure-Samples/cognitive-services-speech-sdk) for details.
 * WebGL uses SpeechRecognitionSystemAzureWebGL, using the [Cognitive Services Speech SDK for JavaScript](https://learn.microsoft.com/en-us/javascript/api/overview/azure/microsoft-cognitiveservices-speech-sdk-readme?view=azure-node-latest).
  
@@ -40,11 +42,17 @@ Azure requires a key, see [Getting Start](https://github.com/USC-ICT/vhtoolkit/w
 
 ### Mobile
 
-Leverages native ASR for both iOS and Android, using the 3rd party Unity asset [KKSpeechRecognizer](https://assetstore.unity.com/packages/tools/audio/mobile-speech-recognizer-73036). Due to the Unity Asset Store's licensing agreement, its packages can not be redistributed. Developers can add them to the VH sample projects themselves. Please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you have any questions.
+Can leverages native ASR for both iOS and Android, using the 3rd party Unity asset [KKSpeechRecognizer](https://assetstore.unity.com/packages/tools/audio/mobile-speech-recognizer-73036). Due to the Unity Asset Store's licensing agreement, its packages can not be redistributed. Developers can add them to the VH sample projects themselves. Please [contact us](https://vhtoolkit.ict.usc.edu/vhtk-download.html) if you have any questions.
+
+The default is using a cloud ASR service (e.g., OpenAI, Azure).
 
 ### Windows
 
 Uses Windows’ native speech recognition feature. This requires Speech Recognition to be enabled in the Windows Settings. See [here](https://support.microsoft.com/en-us/windows/use-voice-recognition-in-windows-83ff75bd-63eb-0b6c-18d4-6fae94050571f) for details, for both both Windows 10 and 11.
+
+### Whisper
+
+Local endpoint, running as a Docker container. [Install Docker](https://docs.docker.com/engine/install/) and then run the load and unload scripts from the \Services folder (faster-whisper).
 
 # Limitations
 Requires 3rd party software, see above.
