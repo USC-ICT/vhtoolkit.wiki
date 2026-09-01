@@ -6,7 +6,10 @@ RIDE Cognition package, \Runtime\Nlp:
 * NlpSystemAnthropic
 * NlpSystemAWSLex
 * NlpSystemChatGPT
+* NlpSystemGemini
+* NlpSystemOllama
 * NlpSystemUnity
+* NlpSystemVLLM
 
 # Approach
 INlpSystem (Interface): 
@@ -71,7 +74,11 @@ To add your own API keys to the VHToolkit, in Unity:
 * Restart the Unity project 
 
 ## Local Services
-For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP)) for instructions on how to set up [Rasa](https://rasa.com) as a local NLP service. 
+For local services on desktops and laptops, the VHToolkit uses a local endpoint wrapped around an AI model, which are often developed on Linux with Python. These can run on Windows with the Windows Subsystem for Linux (WSL). 
+
+Most local services run as Docker containers. [Install Docker](https://docs.docker.com/engine/install/) and then run the load and unload scripts from the \Services folder (e.g., ollama, vllm).
+
+To set up a dedicated local Rasa service, see [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Service:-Rasa-(NLP)) for instructions on how to set up [Rasa](https://rasa.com).
 
 # Limitations
 WebGL requires a proxy (e.g., AWS Lambda) to mitigate [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) issues.
