@@ -52,7 +52,7 @@ Uses Windows’ native speech recognition feature. This requires Speech Recognit
 
 ### Whisper
 
-Local endpoint, running as a Docker container. [Install Docker](https://docs.docker.com/engine/install/) and then run the load and unload scripts from the \Services folder (faster-whisper).
+Local endpoint, running as a Docker container. Use the load and unload scripts in \RideServices\Services for Faster Whisper. See [here](https://github.com/USC-ICT/vhtoolkit/wiki/Set-Up-Local-AI-Services-with-Docker) for setup details.
 
 # Limitations
 Requires 3rd party software, see above.
