@@ -9,6 +9,7 @@
 * [Natural Language Processing (NLP)](https://github.com/USC-ICT/vhtoolkit/wiki/Natural-Language-Processing-(NLP))
 * [Nonverbal Behavior Generation (NVB)](https://github.com/USC-ICT/vhtoolkit/wiki/NonVerbal-Behavior-Generator-(NVBG))
 * [Text-to-Speech Synthesis (TTS)](https://github.com/USC-ICT/vhtoolkit/wiki/Text%E2%80%90To%E2%80%90Speech-(TTS))
+* [Knowledge Retrieval (RAG)](https://github.com/USC-ICT/vhtoolkit/wiki/Knowledge-Retrieval-(RAG))
 # Multi-Platform Support
 * [Augmented & Virtual Reality (AR & VR)](https://github.com/USC-ICT/vhtoolkit/wiki/Augmented-&-Virtual-Reality-(AR-&-VR))
 * [Mobile: Android](https://github.com/USC-ICT/vhtoolkit/wiki/Mobile:-Android)
