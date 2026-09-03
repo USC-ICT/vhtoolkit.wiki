@@ -8,11 +8,12 @@ The VHToolkit defines 5 high-level capabilities:
 
 For most of these capabilities, the VHToolkit implements several technology options, both cloud and local, see table below. Local options are typically provided natively by the operating system, or set up by the developer as a local endpoint. 
 
-| Sensing | ASR | NLP | NVB | TTS |
-| :---- | :---- | :---- | :---- | :---- |
-| AWS Rekognition (cloud) | Azure Speech (cloud) | Anthropic Claude (cloud) | NVBG (cloud, custom) | AWS Polly (cloud) |
-| DeepFace (local Windows) | Android (local) | AWS Lex V2 (cloud) | NVBG (local, (Unity package) | ElevenLabs (cloud) |
-|  | iOS (local) | OpenAI ChatGPT (cloud) |  | MS SAPI (local Windows) |
-|  | Windows (local) | RASA (local) |  |  |
+| Capability | Cloud | Local / on-prem |
+|---|---|---|
+| Language models (NLP) | Anthropic Claude, AWS Lex, OpenAI ChatGPT, Google Gemini | Ollama, Rasa, vLLM (any OpenAI-compatible endpoint) |
+| Speech recognition (ASR) | Azure Speech, Google Gemini, OpenAI Realtime | Faster-Whisper, platform-native (Windows/Android/iOS) |
+| Speech synthesis (TTS) | ElevenLabs (incl. voice cloning), AWS Polly, Azure, Google Gemini | Kokoro, Piper, XTTS v2 |
+| Knowledge grounding (RAG) | OpenAI semantic embeddings | Unity-embedded lexical, hybrid |
+| Sensing | AWS Rekognition, Azure Face (requires MS approval) | DeepFace, OpenFace |
 
-Note that not all technologies are available for all platforms.
+Note that not all technologies are available for all platforms. Local Android and iOS ASR requires separate Unity Asset Store packages and development.
