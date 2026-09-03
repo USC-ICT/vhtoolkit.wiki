@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/USC-ICT/vhtoolkit/wiki/Getting-Started)
 * [Architecture](https://github.com/USC-ICT/vhtoolkit/wiki/Architecture)
 * [Supported Technologies](https://github.com/USC-ICT/vhtoolkit/wiki/Supported-Technologies)
+* [Ethics and Responsible Use](https://github.com/USC-ICT/vhtoolkit/wiki/Ethics-and-Responsible-Use)
 * [Privacy Policy](https://github.com/USC-ICT/vhtoolkit/wiki/Privacy-Policy)
 # Capabilities
 * [Audio-Visual Sensing](https://github.com/USC-ICT/vhtoolkit/wiki/Audio%E2%80%90Visual-Sensing)
